@@ -1,6 +1,6 @@
-# spyexec
+# genspyexec / spyexec
 
-一个 Python 命令行包装工具，用于执行同目录下的 `_upjar.sh` 脚本，并可将所有文件打包为单个 Windows 可执行文件 `spyexec.exe`。
+`spyexec` 是一个 Python 命令行包装工具，用于执行同目录下的 `_upjar.sh` 脚本，并可将所有文件打包为单个 Windows 可执行文件 `spyexec.exe`。本仓库（目录）名为 `genspyexec`。
 
 ## 文件说明
 
@@ -15,6 +15,7 @@
 ## 直接运行（源码方式）
 
 需要 Python 3.10+，以及系统中有 `bash`（Git Bash / WSL / Linux 均可）。
+如果 PATH 中没有 `python`，可用 `py -3.12` 代替（本机即如此）。
 
 ```sh
 python run_spyexec.py                # 直接执行 _upjar.sh
