@@ -2,7 +2,7 @@
 
 
 a = Analysis(
-    ['run_upjar.py'],
+    ['run_spyexec.py'],
     pathex=[],
     binaries=[],
     datas=[('_upjar.sh', '.')],
@@ -22,7 +22,7 @@ exe = EXE(
     a.binaries,
     a.datas,
     [],
-    name='upjar',
+    name='spyexec',
     debug=False,
     bootloader_ignore_signals=False,
     strip=False,

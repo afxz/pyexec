@@ -5,8 +5,8 @@ The shell script is expected to live in the same directory as this tool.
 Any extra command-line arguments are passed through to _upjar.sh unchanged.
 
 Examples:
-    python run_upjar.py
-    python run_upjar.py --cwd /some/path extra-arg1 extra-arg2
+    python run_spyexec.py
+    python run_spyexec.py --cwd /some/path extra-arg1 extra-arg2
 """
 
 from __future__ import annotations
